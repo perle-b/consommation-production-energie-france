@@ -12,3 +12,10 @@ Etude sur l'évolution de la consommation et de la production d'énergie en Fran
 - dbt
 - Streamlit
 - Dagster
+
+❓**Questions pour guider le projet à l'heure actuelle**
+- Comment la consommation d'électricité a évolué ces dernières années ? (à décider la période de temps)
+- Qu'en est-il de la production ?
+- Ratio entreprises vs particuliers dans consommation (chercher si c'est possible à implémenter)
+- Mix énergétique (renouvelables vs fossile)
+- Quel ratio de consommation un type de production peut absorber ?
